@@ -1,32 +1,34 @@
-# 🔐 itejozizow37-droid
+# itejozizow37-droid
 
-**Security Researcher · Pentester · Blockchain Auditor**
-
----
-
-## 📋 Recent Work
-
-### [Vena Protocol — Comprehensive Security Audit](https://github.com/itejozizow37-droid/vena-security-audit)
-
-Full-stack audit of Vena Protocol on Robinhood Chain (chainId 4663).
-
-**Findings:**
-- **HIGH** — MiningV2 idle-pool retroactive reward accrual (conditional, requires `totalPower == 0`)
-- **HIGH** — Single admin EOA controls all protocol contracts
-- **MEDIUM** — Strapi CMS exposes 18 user PII records unauthenticated
-- **MEDIUM** — `fundRewards()` transfers before `_updatePool()` — retroactive rate-cap application
-- **INFO** — 31,037,430 VENA burned by admin EOA across 5 transactions
-
-**Scope:** Smart contract bytecode reverse engineering, storage-based state machine analysis, MEV sandwich simulation, Strapi CMS recon, OSINT
-
-**Tech:** EVM `eth_call` state overrides, calldata spies, `symevm` symbolic analysis, `eth_getStorageAt` mapping slot brute-force
+**Application Security Researcher | Web, API and Web3 security | Python, JavaScript**
 
 ---
 
-## 🛠️ Skills
+## Focus Areas
 
-`Solidity` · `EVM Bytecode` · `Python` · `JavaScript` · `Web3.py/Ethers.js` · `Strapi` · `OSINT` · `Network Recon`
+- **Smart Contract Security** — EVM bytecode reverse engineering, storage layout analysis, state machine verification, access control review
+- **Web/API Pentesting** — authentication flows, authorization models, session handling, input validation, SSRF/SSRF, injection vectors
+- **Infrastructure Review** — deployment configuration, credential exposure, API surface mapping, OSINT
+
+## Methodology
+
+Every assessment follows a structured approach:
+
+1. **Scope & Authorization** — written confirmation of target, boundaries, and disclosure timeline before any testing
+2. **Reconnaissance** — public information gathering, attack surface mapping, technology stack identification
+3. **Analysis** — manual code review, bytecode disassembly, state override simulation, controlled `eth_call` testing
+4. **Verification** — each finding reproduced in a controlled environment with minimal impact
+5. **Reporting** — anonymized evidence, severity rating, remediation guidance
+6. **Disclosure** — responsible disclosure with coordinated fix timeline
+
+## Published Assessments
+
+- **[@fastify/static — Static File Serving Review](https://github.com/itejozizow37-droid/fastify-static-zero-days)** — 5 previously unreported findings: extension handling, path traversal, access control
+- **[Vena Protocol — Security Audit](https://github.com/itejozizow37-droid/vena-security-audit)** — Smart contract accounting review, authorization model analysis, infrastructure assessment
+- **[DEXTools.io — Security Assessment](https://github.com/itejozizow37-droid/dextools-security-audit)** — Authorization flow analysis, session handling, wallet permission model
+- **[VortexDeployer — Security Assessment](https://github.com/itejozizow37-droid/vortexdeployer-pentest)** — Credential exposure review, API access control
+- **[Kintara.gg — Security Assessment](https://github.com/itejozizow37-droid/kintara-security-assessment)** — Web3 MMO vulnerability findings and architectural analysis
 
 ---
 
-*No unauthorized access. All findings are based on on-chain data analysis and OSINT.*
+*All assessments are conducted under written authorization. Evidence is anonymized. No working exploits or sensitive credentials are published.*
